@@ -1,7 +1,8 @@
 ---
 title: "Setting Up MongoDB in Express.Js"
 date: "2025-03-16"
-tags: ["MongoDB", "Node.js", "Guides"]
+tags: ["mongoDB", "node.js", "guides"]
+author: shivam durgude (sd191100)
 ---
 
 # MongoDB

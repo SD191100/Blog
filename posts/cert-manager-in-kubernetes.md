@@ -1,7 +1,8 @@
 ---
-title: "cert-manager-in-kubernetes"
+title: "Cert manager in kubernetes"
 date: "2025-11-13"
-tags: ["Kubernetes", "Devops", "Guides"]
+tags: ["kubernetes", "devops", "guides"]
+author: shivam durgude (sd191100)
 ---
 ### Understanding Certificates and CRDs
 
