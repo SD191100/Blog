@@ -3,6 +3,7 @@ export interface Post {
   date: string;
   slug: string;
   tags: string[];
+  author: string;
   content: string;
 }
 
@@ -11,6 +12,7 @@ export interface PostMetadata {
   date: string;
   slug: string;
   tags: string[];
+  author: string;
   //content: string;
 }
 

@@ -27,6 +27,7 @@ export async function getPostBySlug(slug: string): Promise<Post> {
     }), // ✅ Pre-format the date
     content: processedContent,
     tags: data.tags || [],
+    author: data.author
   };
 }
 
@@ -37,7 +38,7 @@ export async function getAllPosts(): Promise<PostMetadata[]> {
   );
   return posts
     .sort((post1, post2) => (post1.date > post2.date ? -1 : 1))
-    .map(({ slug, title, date, tags }) => ({ slug, title, date, tags }));
+    .map(({ slug, title, date, tags, author }) => ({ slug, title, date, tags, author }));
 }
 
 export async function getAllTags(): Promise<{ tag: string; count: number }[]> {
@@ -56,7 +57,7 @@ export async function getPostByTag(tag: string): Promise<PostMetadata[]> {
   const allPosts = await getAllPosts();
   return allPosts
     .filter((post) => post.tags.includes(tag))
-    .map(({ slug, title, date, tags }) => ({ slug, title, tags, date }));
+    .map(({ slug, title, date, tags, author }) => ({ slug, title, tags, date, author }));
 }
 
 export const POSTS_PER_PAGE = 10;

@@ -2,6 +2,7 @@
 title: "Git Cheatsheet"
 date: "2025-01-21"
 tags: ["git", "cli", "cheatsheet"]
+author: shivam durgude (sd191100)
 ---
 ### Git Cheatsheet
 

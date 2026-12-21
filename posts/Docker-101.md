@@ -1,7 +1,8 @@
 ---
-title: "Docker-101:how to install and use Docker"
+title: "Docker-101: how to install and use Docker"
 date: "2025-03-14"
-tags: ["Docker", "Devops", "Guides"]
+tags: ["docker", "devops", "guides"]
+author: shivam durgude (sd191100)
 ---
 
 # Docker

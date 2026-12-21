@@ -12,12 +12,13 @@ const TagPosts = ({ tag, posts }: { tag: string; posts: PostMetadata[] }) => {
         </p>
       </div>
       <div className="mt-10">
-        {posts.map(({ title, date, slug }) => (
+        {posts.map(({ title, date, slug, tags }) => (
           <PostHeader
             key={slug}
             title={title}
             date={date}
             slug={slug}
+            tags={tags}
           />
         ))}
       </div>
